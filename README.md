@@ -113,9 +113,11 @@ Science Input Helper 就是为这些场景做的。
 
 ## 安装
 
-Science Input Helper 目前还没有进入 Obsidian 官方社区插件市场，可以通过以下方式安装。
+### 推荐方式：从 Obsidian 社区插件安装
 
-### 推荐方式：从 GitHub Releases 安装
+在 Obsidian 中打开「设置 → 第三方插件 → 浏览」，搜索 **Science Input Helper**，安装后点击「启用」。也可以在 [Obsidian 官方插件目录](https://community.obsidian.md/plugins/science-input-helper) 点击 **Add to Obsidian**。
+
+### 备选方式：从 GitHub Releases 手动安装
 
 1. 打开本仓库的 [Releases 页面](https://github.com/xuxinxi14/science-input-helper/releases)。
 2. 下载最新版本中的三个文件：
@@ -371,9 +373,11 @@ It is not suitable for:
 
 ### Installation
 
-Science Input Helper is not yet listed in the official Obsidian Community Plugins directory.
+#### Recommended: Install from Obsidian Community plugins
 
-Recommended installation:
+In Obsidian, open **Settings → Community plugins → Browse**, search for **Science Input Helper**, then install and enable it. You can also select **Add to Obsidian** on the [official plugin listing](https://community.obsidian.md/plugins/science-input-helper).
+
+#### Alternative: Install manually from GitHub Releases
 
 1. Open the [Releases page](https://github.com/xuxinxi14/science-input-helper/releases).
 2. Download:
